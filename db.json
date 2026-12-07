@@ -1,7 +1,10 @@
 {
   "todos": [
-    { "id": "1", "title": "Estudar Vue.js", "completed": false },
-    { "id": "2", "title": "Configurar o json-server", "completed": true },
-    { "id": "3", "title": "Criar a store com Pinia", "completed": false }
-  ]
+    {
+      "title": "Tarefa de teste",
+      "completed": true,
+      "id": "DwlR83tuyeA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
