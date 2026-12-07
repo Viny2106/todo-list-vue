@@ -2,7 +2,7 @@
   "todos": [
     {
       "title": "Tarefa de teste",
-      "completed": false,
+      "completed": true,
       "id": "DwlR83tuyeA"
     },
     {
@@ -12,7 +12,7 @@
     },
     {
       "title": "Compras",
-      "completed": true,
+      "completed": false,
       "id": "3INUXzE8nDU"
     },
     {
