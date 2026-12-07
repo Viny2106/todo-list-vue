@@ -1,29 +1,24 @@
 {
   "todos": [
     {
-      "title": "Tarefa de teste",
-      "completed": true,
-      "id": "DwlR83tuyeA"
+      "title": "Jantar",
+      "completed": false,
+      "id": "AA50qM607Mc"
     },
     {
-      "title": "Estudar",
+      "title": "Aniversario",
       "completed": true,
-      "id": "dIOHP7IPbzY"
+      "id": "pSweg1VzpmM"
     },
     {
       "title": "Compras",
       "completed": true,
-      "id": "3INUXzE8nDU"
+      "id": "VVylO_AAbnY"
     },
     {
-      "title": "Aniversário",
-      "completed": true,
-      "id": "lS2mDxplYZA"
-    },
-    {
-      "title": "Jantar",
+      "title": "Estudar para Prova",
       "completed": false,
-      "id": "FO8kwJIvRCw"
+      "id": "p6bVh8t1tDg"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

@@ -21,8 +21,8 @@ async function handleAddTodo() {
 <template>
   <div class="todo-container">
     <header class="todo-header">
-      <h1> Minhas Tarefas</h1>
-      <RouterLink to="/profile" class="profile-link"> Perfil</RouterLink>
+      <h1>Minhas Tarefas</h1>
+      <RouterLink to="/profile" class="profile-link">Perfil</RouterLink>
     </header>
 
     <form class="todo-form" @submit.prevent="handleAddTodo">
@@ -35,11 +35,11 @@ async function handleAddTodo() {
       <button type="submit" :disabled="store.loading || !newTodoTitle.trim()">Adicionar</button>
     </form>
 
-    <p v-if="store.error" class="message error"> {{ store.error }}</p>
+    <p v-if="store.error" class="message error">{{ store.error }}</p>
 
     <p v-if="store.loading && store.todos.length === 0" class="message">Carregando tarefas...</p>
     <p v-else-if="store.todos.length === 0 && !store.error" class="message">
-      Nenhuma tarefa ainda. Adicione a primeira! 
+      Nenhuma tarefa ainda. Adicione a primeira!
     </p>
     <ul v-else class="todo-list">
       <li
@@ -56,9 +56,7 @@ async function handleAddTodo() {
           />
           <span>{{ todo.title }}</span>
         </label>
-        <button class="delete-btn" aria-label="Deletar tarefa" @click="store.deleteTodo(todo.id)">
-          
-        </button>
+        <button class="delete-btn" @click="store.deleteTodo(todo.id)">Excluir</button>
       </li>
     </ul>
 
@@ -184,15 +182,18 @@ async function handleAddTodo() {
 }
 
 .delete-btn {
-  background: none;
-  border: none;
-  font-size: 1.1rem;
+  padding: 6px 12px;
+  background: #fdecea;
+  color: #c0392b;
+  border: 1px solid #f5c6c0;
+  border-radius: 6px;
+  font-size: 0.85rem;
   cursor: pointer;
-  opacity: 0.6;
 }
 
 .delete-btn:hover {
-  opacity: 1;
+  background: #c0392b;
+  color: #fff;
 }
 
 .todo-footer {
