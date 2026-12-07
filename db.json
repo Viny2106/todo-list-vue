@@ -2,8 +2,23 @@
   "todos": [
     {
       "title": "Tarefa de teste",
-      "completed": true,
+      "completed": false,
       "id": "DwlR83tuyeA"
+    },
+    {
+      "title": "Estudar",
+      "completed": false,
+      "id": "dIOHP7IPbzY"
+    },
+    {
+      "title": "Compras",
+      "completed": true,
+      "id": "3INUXzE8nDU"
+    },
+    {
+      "title": "Aniversário",
+      "completed": true,
+      "id": "lS2mDxplYZA"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
