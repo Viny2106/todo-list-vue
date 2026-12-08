@@ -1,4 +1,4 @@
-# ✅ Todo List com Vue.js
+#  Todo List com Vue.js
 
 ![Vue.js](https://img.shields.io/badge/Vue.js_3-42b883?style=for-the-badge&logo=vuedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -29,7 +29,7 @@ Aplicação de gerenciamento de tarefas construída com **Vue 3 + TypeScript**, 
 
 ---
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
 | | Funcionalidade | Onde está |
 |---|---|---|
@@ -46,7 +46,7 @@ Aplicação de gerenciamento de tarefas construída com **Vue 3 + TypeScript**, 
 
 ---
 
-## 🚀 Como rodar o projeto
+##  Como rodar o projeto
 
 ### Pré-requisitos
 
@@ -95,7 +95,7 @@ Para parar os dois servidores: **Ctrl + C** no Terminal.
 
 ---
 
-## 📜 Scripts disponíveis
+##  Scripts disponíveis
 
 | Comando | O que faz |
 |---|---|
@@ -108,7 +108,7 @@ Para parar os dois servidores: **Ctrl + C** no Terminal.
 
 ---
 
-## 🏗️ Arquitetura
+##  Arquitetura
 
 Os componentes **nunca falam direto com a API**: todo pedido passa pela store, e a tela só muda depois que a API confirma.
 
@@ -154,7 +154,7 @@ todo-list-vue/
 
 ---
 
-## 🗄️ API REST (json-server)
+##  API REST (json-server)
 
 O json-server cria uma API REST completa a partir da chave `"todos"` do `db.json`:
 
@@ -177,7 +177,7 @@ Formato de uma tarefa:
 
 ---
 
-## 🧪 Testes
+##  Testes
 
 ```bash
 npm run test:unit
@@ -199,7 +199,7 @@ São **9 testes** da store, escritos no padrão **AAA** (Arrange, Act, Assert). 
 
 ---
 
-## 📋 Requisitos do enunciado × implementação
+##  Requisitos do enunciado × implementação
 
 | # | Requisito | Como foi atendido | Status |
 |---|---|---|---|
@@ -259,5 +259,5 @@ Com `() => import(...)`, o código da página de perfil só é baixado quando o 
 ---
 
 <p align="center">
-  Feito com 💚 por <b>Vinicius da Costa Chaves</b> · FGV · 2026
+   <b> Vinicius Costa </b> · FGV · 2026
 </p>
