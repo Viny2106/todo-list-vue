@@ -9,7 +9,7 @@
 ![Node.js](https://img.shields.io/badge/Node.js_20.19+-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
 > **Projeto Final** · Desenvolvimento de Web Frontend · FGV
-> Autor: ** Vinicius Costa ** · [GitHub @Viny2106](https://github.com/Viny2106)
+> Autor: **Vinicius Costa** · [GitHub @Viny2106](https://github.com/Viny2106)
 
 Aplicação de gerenciamento de tarefas construída com **Vue 3 + TypeScript**, com estado centralizado no **Pinia**, navegação com **Vue Router**, testes unitários com **Vitest** e uma API REST simulada com **json-server**.
 
